@@ -13,7 +13,11 @@ val appVersionName: String = providers
 
 android {
     namespace = "com.gocity.countrypicker.example"
-    compileSdk = libs.versions.sdk.compile.get().toInt()
+    compileSdk {
+        version = release(libs.versions.sdk.compile.get().toInt()) {
+            minorApiLevel = libs.versions.sdk.compileMinor.get().toInt()
+        }
+    }
 
     defaultConfig {
         applicationId = "com.gocity.countrypicker.example"
