@@ -11,7 +11,6 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.text.input.KeyboardActionHandler
 import androidx.compose.foundation.text.input.TextFieldLineLimits
-import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ExposedDropdownMenuDefaults
 import androidx.compose.material3.LocalTextStyle
 import androidx.compose.material3.MaterialTheme
@@ -208,7 +207,6 @@ object PhoneNumberPickerDefaults {
  * Drawn with the same decoration and container as [OutlinedTextField] so that it has the same
  * height, padding and colors as the number field at any font size.
  */
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun DialCodeButton(
     country: Country,

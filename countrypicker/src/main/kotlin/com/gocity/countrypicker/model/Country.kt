@@ -53,8 +53,8 @@ fun getAllCountries(locale: Locale = Locale.getDefault()): List<Country> =
     Locale.getISOCountries().map { countryFor(it, locale) }
         // Put user's current locale's country at the top of the list
         .partition { it.isoCode == locale.country }
-        .let { (currentCountry, remainingCounties) ->
-            currentCountry + remainingCounties.sortedBy { it.name.removeDiacritics }
+        .let { [currentCountry, remainingCountries] ->
+            currentCountry + remainingCountries.sortedBy { it.name.removeDiacritics }
         } // Ensures that countries with accents in the name are sorted correctly
 
 internal fun countryFor(isoCode: String, locale: Locale = Locale.getDefault()) =

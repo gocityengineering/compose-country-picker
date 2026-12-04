@@ -7,7 +7,7 @@ class StringExtensionKtTest {
 
     @Test
     fun `removing diacritics`() {
-        for ((input, result) in listOf(
+        for ([input, result] in listOf(
             "Björn" to "Bjorn",
             "Français" to "Francais",
             "René" to "Rene",
@@ -26,7 +26,7 @@ class StringExtensionKtTest {
 
     @Test
     fun `first letters`() {
-        for ((input, result) in listOf(
+        for ([input, result] in listOf(
             "United States" to "US",
             "United Kingdom" to "UK"
         )) {

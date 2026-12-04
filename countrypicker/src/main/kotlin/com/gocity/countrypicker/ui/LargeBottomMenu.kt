@@ -50,7 +50,6 @@ import com.gocity.countrypicker.ui.icons.CountryPickerIcon
  * alternative. Heavily borrowed from the below article
  * @see <a href="https://proandroiddev.com/improving-the-compose-dropdownmenu-88469b1ef34">Improving the Compose DropdownMenu by Peter Törnhult</a>
  */
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 internal fun <T> LargeBottomMenu(
     modifier: Modifier = Modifier,
