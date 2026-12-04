@@ -75,7 +75,11 @@ publishing {
 
 android {
     namespace = "com.gocity.countrypicker"
-    compileSdk = libs.versions.sdk.compile.get().toInt()
+    compileSdk {
+        version = release(libs.versions.sdk.compile.get().toInt()) {
+            minorApiLevel = libs.versions.sdk.compileMinor.get().toInt()
+        }
+    }
     defaultConfig {
         minSdk = libs.versions.sdk.min.get().toInt()
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"

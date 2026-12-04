@@ -7,6 +7,16 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-12-04
+
+### Changed
+
+- The minimum SDK is now 24 (Android 7.0), as required by Material3 1.5.0
+- Compiled against Android API 37.1, as required by the latest Compose libraries
+- Upgraded to Compose BOM 2026.12.00 and Lifecycle 2.11.1
+- Upgraded libphonenumber to 9.0.45, for the latest phone number metadata
+- Upgraded to Kotlin 2.5.0, Android Gradle Plugin 9.5.3 and Gradle 9.9.3
+
 ## [1.4.1] - 2026-11-06
 
 ### Changed
