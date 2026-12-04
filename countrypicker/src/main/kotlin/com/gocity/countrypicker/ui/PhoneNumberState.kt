@@ -17,7 +17,7 @@ import androidx.compose.runtime.saveable.Saver
 import androidx.compose.runtime.saveable.listSaver
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.text.intl.Locale
+import androidx.compose.ui.platform.LocalLocale
 import com.gocity.countrypicker.model.Country
 import com.gocity.countrypicker.model.PhoneNumberValidity
 import com.gocity.countrypicker.model.countryFor
@@ -158,7 +158,7 @@ class PhoneNumberState(
 fun rememberPhoneNumberState(
     initialCountry: Country? = null,
     initialNumber: String = "",
-    countries: List<Country> = remember(Locale.current) { getAllPhoneCountries() },
+    countries: List<Country> = remember(LocalLocale.current) { getAllPhoneCountries() },
 ): PhoneNumberState {
     val state = rememberSaveable(saver = PhoneNumberState.saver(countries)) {
         PhoneNumberState(initialCountry ?: countries.first(), initialNumber, countries)

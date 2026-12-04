@@ -13,6 +13,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 - The minimum SDK is now 24 (Android 7.0), as required by Material3 1.5.0
 - Compiled against Android API 37.1, as required by the latest Compose libraries
+- The current locale is now read from `LocalLocale`, so country names update reliably when the
+  locale changes. Replaced the other APIs deprecated in the latest Compose libraries.
 - Upgraded to Compose BOM 2026.12.00 and Lifecycle 2.11.1
 - Upgraded libphonenumber to 9.0.45, for the latest phone number metadata
 - Upgraded to Kotlin 2.5.0, Android Gradle Plugin 9.5.3 and Gradle 9.9.3

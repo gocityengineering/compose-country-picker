@@ -223,6 +223,10 @@ private fun DialCodeButton(
     val changeCountry = stringResource(R.string.change_country)
     val interactionSource = remember { MutableInteractionSource() }
     val dialCode = country.dialCode.orEmpty()
+    // DecorationBox has no overload without a VisualTransformation, so it can't use
+    // OutputTransformation yet
+    @Suppress("DEPRECATION")
+    val noVisualTransformation = VisualTransformation.None
     Box(
         modifier = Modifier
             .clip(shape)
@@ -256,7 +260,7 @@ private fun DialCodeButton(
             },
             enabled = enabled,
             singleLine = true,
-            visualTransformation = VisualTransformation.None,
+            visualTransformation = noVisualTransformation,
             interactionSource = interactionSource,
             trailingIcon = { ExposedDropdownMenuDefaults.TrailingIcon(expanded) },
             colors = colors,
